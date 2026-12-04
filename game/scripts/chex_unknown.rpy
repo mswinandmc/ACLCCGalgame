@@ -389,3 +389,21 @@ label chex_unknown_baile_lefthanded:
     baile '右手喵，左手太别扭了喵'
     
     return
+
+
+label chex_new_music:
+    show screen chapter_title("某天")
+    nvl clear
+    mwam.nvl "[[20xx.xx.xx-14.47.22-下午.mp3]"
+    mwam.nvl "我随便敲敲出了一段我觉得还行的旋律"
+    menu:
+        mwam.nvl "你们要不要听一听"
+        "听":
+            pass
+        "不听":
+            return
+    mc.nvl "我听听看"
+    # music
+    mc.nvl "感觉还行"
+    mwam.nvl.comment "注意到我文笔真不行，写不下去了有没有懂的"
+    return
