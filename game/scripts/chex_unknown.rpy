@@ -396,8 +396,8 @@ label chex_new_music:
     nvl clear
     mwam.nvl "[[20xx.xx.xx-14.47.22-下午.mp3]"
     mwam.nvl "我随便敲敲出了一段我觉得还行的旋律"
-    menu:
-        mwam.nvl "你们要不要听一听"
+    mwam.nvl "你们要不要听一听"
+    menu(nvl=True):
         "听":
             pass
         "不听":
