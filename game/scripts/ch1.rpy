@@ -197,7 +197,8 @@ label ch1:
     play music "mus_astral_calm.mp3"
     $ renpy.notify("♪ ms_win_and_mc - Astral Calm")
 
-    yangsy.comment "迎面而来的消息洪流差点使你连最开始的问题都给忘掉了。\n{w=1.0}不过缓过神来的你还是尽量过了一遍大致内容。"
+    "迎面而来的信息洪流使我差点连自己最开始的问题都给忘掉。"
+    "稍微缓过神来过后，{w=0.5}我又大致看了一遍消息内容。\n{w=1.0}虽然一时间还是有点晕，{w=0.5}但总感觉应该也不是完全不可理解。"
 
     mc.nvl "{......}{w=1.0}谢谢，{w=0.5}我大概明白了"
     gra.nvl "那就好\n{w=0.5}我还担心这么多字会不会把你给看迷糊呢"
@@ -212,29 +213,25 @@ label ch1:
     # "Grafrustix又开始耐心地跟你解释起了QQ的使用方法，{w=0.5}以及关于QQ群聊的一些信息。"
     # "你本来还想继续询问“该怎么做魔改”之类的更多疑问——\n{w=0.5}但你母亲却已经在催你去睡觉了。"
 
+    "耳朵灵敏地察觉到了母亲的声音。\n{w=1.0}尽管隔着道墙传过来的声音并不是很清晰，{w=0.5}但我仍能辨认出她是在催我赶紧睡觉。"
+
     nvl clear
     mc.nvl "我先不聊了"
-    gra.nvl "？"
+    gra.nvl "？{w=1.0}{nw}"
     gra.nvl "这么早就睡？"
-    baile.nvl "睡啥睡"
-    baile.nvl "起来嗨"
+    baile.nvl "睡啥睡{w=0.5}{nw}"
+    baile.nvl "起来嗨{w=1.0}{nw}"
     mwam.nvl "养生呢搁这"
     # mc.nvl "不是，是我['妈' if has_phone else '母亲']叫我睡觉了"
-    mc.nvl "不是，是我妈叫我睡觉了"
-    gra.nvl "这样"
+    mc.nvl "不是，{w=0.5}是我妈叫我睡觉了"
+    gra.nvl "这样{w=1.0}{nw}"
     gra.nvl "那就祝你好梦"
     mwam.nvl "明天见"
     morin.nvl "晚安"
     system.nvl "[yangsy.nvl]{reply}🌙{/reply}{fast}"
     
     stop music fadeout 2.0
-    play sound "snd_screen_wipe_out.wav"
-    scene black with wipeadofai
-    
-    with Pause(1.0)
-
-    play sound "snd_screen_wipe_in.wav"
-    scene bg star with wipeadofai
+    scene bg star with dissolve
 
     "我躺在床上回想今晚发生的一切，{w=0.5}心中充满了干劲，{w=0.5}很快就进入了梦乡。"
     "窗外繁星点点，{w=0.5}或许{w=0.25}象征着无数个明天吧。"
