@@ -10,7 +10,7 @@ default variables = {
     "in_setup": False,
     "gra_chemistry_name": None,
     "overwatch_first": None,
-    "volunteer_to_do_curse": None,
+    "want_to_do_curse": None,
     "yangsy_curse_impression": None,
 }
 
@@ -30,15 +30,18 @@ init python:
         if persistent.variables is None:
             persistent.variables = {}
 
-        for key, default in (
-            ("has_seen_ending", False),
-            ("duplicate_name_fixed", False),
-            ("setup_saw_debug_screen", False),
-        ):
+        for key, value in {
+            "has_seen_ending": False,
+            "duplicate_name_fixed": False,
+            "setup_saw_debug_screen": False,
+        }.items():
             if key not in persistent.variables:
-                persistent.variables[key] = default
+                persistent.variables[key] = value
 
         # 兼容旧存档：把旧的属性写法迁移到字典，然后删掉旧属性。
         for old_key in ("has_seen_ending", "duplicate_name_fixed", "setup_saw_debug_screen"):
             if persistent.__dict__.pop(old_key, None):
                 persistent.variables[old_key] = True
+        
+        if "volunteer_to_do_curse" in persistent.variables:
+            persistent.variables["want_to_do_curse"] = persistent.variables.pop("volunteer_to_do_curse")

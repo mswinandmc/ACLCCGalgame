@@ -204,47 +204,4 @@ label ch2:
     gra.nvl "{cps=*0.25}{......}{/cps}"
     $ renpy.music.set_pause(False)
 
-    gra.nvl "{at}[mc.nvl]{/at} 诶，{w=0.5}话说{w=0.25}你要不要做个魔改试试水？"
-    mc.nvl "我？"
-    gra.nvl "对啊"
-    gra.nvl "毕竟都加入ACLC了"
-    dwen.nvl "也许会有我们都想不到的点子呢"
-    gra.nvl "说不定下一个出名的魔改作者就是你呢？"
-    yangsy.nvl "我们都很期待你能做出自己的作品哦"
-    yangsy.nvl "不过其实不做也没事的 {w=0.5}你这不才刚进群两天嘛（"
-    gra.nvl "并且这里很多成员也都不做魔改\n{w=1.0}好的魔改所需的想象力和创造力也不是所有人都拥有的"
-    gra.nvl "总之，{w=0.5}看你的决定了"
-
-    $ variables["volunteer_to_do_curse"] = None
-    menu(nvl=True):
-        "我会尝试去做的":
-            $ variables["volunteer_to_do_curse"] = True
-            mc.nvl "好吧"
-            mc.nvl "我会争取做出属于自己的魔改的"
-            yangsy.nvl "嗯 {w=0.25}勇气可嘉（"
-            gra.nvl "那我们就等着你发作品的那一天了哦？"
-            # myworldzycpc.nvl "😰"
-            mc.nvl "话说{......}{w=0.5}可以教我怎么做吗？\n{w=1.0}我现在连怎么改音乐都不会"
-            gra.nvl "emm"
-            gra.nvl "现在互联网这么发达，{w=0.5}有什么问题上网解决就是了"
-            # nona.nvl "是啊，我还在用Au改音乐呢"
-            # yangsy.nvl "你那是特例（"
-            yangsy.nvl "诶别这么说 {w=0.5}网上教程哪有自己人教的好（"
-
-            mc.nvl "话说，{w=0.25}刚刚听小绿君说的那些，{w=0.5}感觉好可怕……"
-            gra.nvl "没事的，{w=0.25}做魔改一开始踩坑很正常"
-            yangsy.nvl "我们这些魔改作者也都或多或少踩过些坑的"
-            yangsy.nvl "但正是因为踩过这些坑\n{w=0.5}我们才会知道哪里有坑 {w=0.25}以及该怎么躲开它们"
-            mc.nvl "这样吗"
-            gra.nvl "嗯，{w=0.25}希望你能在踩坑的过程中不断学习，{w=0.5}走过这段坑坑洼洼的路，{w=0.5}迎接你的将是光明大道"
-            
-        "我暂时还不太想做":
-            $ variables["volunteer_to_do_curse"] = False
-            mc.nvl "算了"
-            mc.nvl "我暂时还不太想做，和大家在一起就够了"
-            yangsy.nvl "意料之中呢 {w=1.0}不过没关系（"
-            gra.nvl "无论做不做魔改，{w=0.5}我们ACLC都一样欢迎你！"
-            # myworldzycpc.nvl "太好了，吓得我都不敢说话了…"
-            # yangsy.nvl "至于吗…\n[['''.gif]"
-    
     return
