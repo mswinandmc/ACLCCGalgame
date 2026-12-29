@@ -349,6 +349,51 @@ layeredimage yangsy:
 
 default yoosee = CharacterWithData("祐荽", image="yoosee", what_prefix="", what_suffix="")
 
+layeredimage yoosee:
+
+    group body prefix bd:
+        attribute bd0 default:
+            "char/yoosee/body0.png"
+        attribute bd1:
+            "char/yoosee/body1.png"
+        attribute bd2:
+            "char/yoosee/body2.png"
+        attribute bd3:
+            "char/yoosee/body3.png"
+    
+    attribute shd:
+        "char/yoosee/shadow.png"
+    
+    group eye prefix fe:
+        attribute s default:
+            "char/yoosee/eyes_s.png"
+        attribute m:
+            "char/yoosee/eyes_m.png"
+        attribute l:
+            "char/yoosee/eyes_l.png"
+        attribute s_f default:
+            "char/yoosee/eyes_s_f.png"
+        attribute m_f:
+            "char/yoosee/eyes_m_f.png"
+        attribute l_f:
+            "char/yoosee/eyes_l_f.png"
+        attribute s_b default:
+            "char/yoosee/eyes_s_b.png"
+        attribute m_b:
+            "char/yoosee/eyes_m_b.png"
+        attribute l_b:
+            "char/yoosee/eyes_l_b.png"
+        attribute c default:
+            "char/yoosee/eyes_closed.png"
+
+    group mouth prefix fm:
+        attribute n default: 
+            "char/yoosee/mouth.png"
+        attribute no: 
+            "char/yoosee/mouth_open.png"
+        attribute h: 
+            "char/yoosee/mouth_grin.png"
+
 # image side yoosee = "char/yoosee/avatar.jpg"
 # image yoosee = "char/yoosee/normal.png"
 
